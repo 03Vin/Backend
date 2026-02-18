@@ -1,65 +1,148 @@
-# Scalable REST API & Frontend
+# 🚀 Scalable REST API with Authentication & RBAC
 
-This project is a scalable REST API with Authentication, Role-Based Access Control (RBAC), and a frontend Dashboard.
+A full-stack scalable REST API built with **Node.js**, **Express**, and **MongoDB**, featuring **JWT Authentication**, **Role-Based Access Control (RBAC)**, API versioning, and a modern **React + Vite + TailwindCSS** frontend dashboard for testing and interaction.
 
-## Features
+## 📌 Project Overview
 
-- **Backend**: Node.js, Express, MongoDB
-- **Frontend**: React, Vite, TailwindCSS
-- **Authentication**: JWT, bcrypt, httpOnly cookies (optional) / Authorization Header
-- **RBAC**: User vs Admin roles
-- **Documentation**: Swagger UI at `/api-docs`
+This project demonstrates a production-ready backend architecture with secure authentication, structured folder organization, middleware-based authorization, and complete API documentation using Swagger.
 
-## Setup & Running
+It also includes a lightweight frontend dashboard to interact with and test the APIs.
 
-### Prerequisites
+## 🛠 Tech Stack
 
-- Node.js (v14+)
-- MongoDB (Running locally on port 27017)
+### 🔹 Backend
+- **Node.js**
+- **Express.js**
+- **MongoDB** (Mongoose)
+- **JWT Authentication**
+- **bcrypt** (Password Hashing)
+- **Role-Based Access Middleware**
+- **Swagger UI** (API Documentation)
 
-### Backend
+### 🔹 Frontend
+- **React** (Vite)
+- **TailwindCSS**
+- **Axios**
 
-1.  Navigate to `server`:
-    ```bash
-    cd server
-    ```
-2.  Install dependencies:
-    ```bash
-    npm install
-    ```
-3.  Start server:
-    ```bash
-    npm run dev
-    ```
-    Server runs on `http://localhost:5000`.
-    Swagger Docs: `http://localhost:5000/api-docs`
+## 🔐 Core Features
 
-### Frontend
+### ✅ Authentication
+- User Registration
+- Secure Login
+- Password hashing using bcrypt
+- JWT-based authentication
+- Token via Authorization Header (Bearer Token)
 
-1.  Navigate to `client`:
-    ```bash
-    cd client
-    ```
-2.  Install dependencies:
-    ```bash
-    npm install
-    ```
-3.  Start client:
-    ```bash
-    npm run dev
-    ```
-    Client runs on `http://localhost:5173`.
+### ✅ Role-Based Access Control (RBAC)
+- **user** role
+- **admin** role
+- Middleware-protected routes
 
-## API Endpoints
+### ✅ Task Management (CRUD)
+- Create tasks
+- Fetch tasks
+- Protected routes
 
-- `POST /api/auth/register`: Register
-- `POST /api/auth/login`: Login
-- `GET /api/tasks`: Get tasks
-- `POST /api/tasks`: Create task
+### ✅ API Documentation
+- Interactive Swagger UI
+- Available at: `/api-docs`
 
-## Testing
+## 📂 Project Structure
 
-1.  Open `http://localhost:5173`.
-2.  Register a new account.
-3.  Login and manage tasks.
-4.  Check API docs at `http://localhost:5000/api-docs`.
+```bash
+root
+│
+├── client/        # React Frontend
+│   ├── src/
+│   └── ...
+│
+├── server/        # Express Backend
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   └── ...
+│
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 📋 Prerequisites
+- **Node.js** (v14 or above recommended)
+- **MongoDB** (Running locally on port 27017)
+
+### 🔹 Backend Setup
+
+1️⃣ Navigate to the server folder:
+```bash
+cd server
+```
+
+2️⃣ Install dependencies:
+```bash
+npm install
+```
+
+3️⃣ Start development server:
+```bash
+npm run dev
+```
+
+📍 **Backend runs on:** `http://localhost:5000`  
+📘 **Swagger Documentation:** `http://localhost:5000/api-docs`
+
+### 🔹 Frontend Setup
+
+1️⃣ Navigate to the client folder:
+```bash
+cd client
+```
+
+2️⃣ Install dependencies:
+```bash
+npm install
+```
+
+3️⃣ Start development server:
+```bash
+npm run dev
+```
+
+📍 **Frontend runs on:** `http://localhost:5173`
+
+## 📡 API Endpoints
+
+### 🔐 Authentication
+- `POST /api/auth/register` → Register new user
+- `POST /api/auth/login` → Login user
+
+### 📌 Tasks
+- `GET /api/tasks` → Get all tasks (Protected)
+- `POST /api/tasks` → Create task (Protected)
+
+## 🧪 How to Test
+
+1. Start backend server.
+2. Start frontend client.
+3. Open `http://localhost:5173`.
+4. Register a new account.
+5. Login and manage tasks.
+6. Explore Swagger documentation at `http://localhost:5000/api-docs`.
+
+## 🔒 Security Highlights
+- Passwords hashed using bcrypt
+- JWT-based authentication
+- Middleware-based route protection
+- Role-based authorization checks
+- Structured error handling
+
+## 📈 Scalability Considerations
+- Modular folder structure
+- Middleware-driven architecture
+- Separation of concerns (Controller, Model, Routes)
+- Easily extendable for additional entities
+
+## 👨💻 Author
+**Vinay Singh**  
+B.Tech CSE
